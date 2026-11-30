@@ -12,7 +12,9 @@
 
   MINECRAFT WEB 1.8>
 - https://chromebook75624-cyber.github.io/eaglercraftx1-8.github.io/
-- 
+
+
+- file:///home/chronos/user/Downloads/EaglercraftX_1.8_Offline_en_US.html
   
 
 
