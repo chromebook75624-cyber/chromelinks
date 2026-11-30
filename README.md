@@ -17,6 +17,6 @@
 - [Visit GitHub](file:///home/chronos/user/Downloads/EaglercraftX_1.8_Offline_en_US.html)
 file:///home/chronos/user/Downloads/EaglercraftX_1.8_Offline_en_US.html
   
-
+https://neocities.org/site/ecmodded20w/confirm_email/225d31
 
 
