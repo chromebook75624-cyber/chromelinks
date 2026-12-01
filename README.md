@@ -10,13 +10,10 @@
 
 - https://www.mediafire.com/file/vvhydlnhy7cx7ir/eaglercraft-26.2-0.6.html/file
 
-  MINECRAFT WEB 1.8>
+  MINECRAFT WEB
 - https://chromebook75624-cyber.github.io/eaglercraftx1-8.github.io/
 
-
-- [Visit GitHub](file:///home/chronos/user/Downloads/EaglercraftX_1.8_Offline_en_US.html)
-file:///home/chronos/user/Downloads/EaglercraftX_1.8_Offline_en_US.html
-  
-https://neocities.org/site/ecmodded20w/confirm_email/225d31
+20w14inf port modded
+- https://eagler-20w14inf-modded.surge.sh
 
 
