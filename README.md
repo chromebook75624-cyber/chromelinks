@@ -13,7 +13,8 @@
   MINECRAFT WEB
 - https://chromebook75624-cyber.github.io/eaglercraftx1-8.github.io/
 
-20w14inf port modded
-- https://eagler-20w14inf-modded.surge.sh
+20w14inf port modded and unmodded
+-  https://chromebook75624-cyber.github.io/Eaglercraft-
+-  https://eagler-20w14inf-modded.surge.sh
 
 
