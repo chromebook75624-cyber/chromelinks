@@ -7,6 +7,7 @@
 - https://share.google/WhsLDjXjULGvAF0ki
 - https://cdn.jsdelivr.net/gh/rykcbaoolNEW/duck/duck.svg#/
 - https://cdn.jsdelivr.net/gh/chromebook75624-cyber/duck/duckmath.svg#/
+- snowrider3d.surge.sh
 
 - https://www.mediafire.com/file/vvhydlnhy7cx7ir/eaglercraft-26.2-0.6.html/file
 
